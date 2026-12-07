@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Josefin Sans", system-ui, -apple-system, sans-serif;
+  --color-brand: #0F766E;
+  --color-brand-dark: #115E59;
+  --color-brand-light: #14B8A6;
+  --color-accent: #0369A1;
+  --color-surface: #F0FDFA;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, a, select, input[type="range"] {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* Custom range slider styling */
+input[type="range"].range-teal {
+  accent-color: #0F766E;
+}
